@@ -340,6 +340,4 @@ EmployeeAPI Demo Project
 
 ASP.NET Core + GitHub Actions CI/CD
 
-## CI/CD Status
 
-GitHub Actions is configured for this project.
